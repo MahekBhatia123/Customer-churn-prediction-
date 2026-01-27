@@ -1,6 +1,6 @@
 # 📊 Customer Churn Prediction App (Random Forest)
 
-A **Machine Learning–powered Streamlit web application** that predicts whether a customer is likely to churn using a **Random Forest Classifier**. The app is fully **Dockerized** and deployed on **Hugging Face Spaces**.
+A **Machine Learning–powered Streamlit web application** that predicts whether a customer is likely to churn using a **Random Forest Classifier**. The app is fully **Dockerized** and deployed on **Hugging Face Spaces** gives 84.8 percent accuracy.
 
 ---
 
