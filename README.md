@@ -126,21 +126,10 @@ http://localhost:7860
 
 ---
 
-## 📌 Future Enhancements
+---
 
-* Display churn probability with progress bar
-* Feature importance visualization (Random Forest)
-* Improved UI/UX styling
-* Model retraining with additional features
 
 ---
 
-## 👩‍💻 Author
 
-**Mahek Bhatia**
-Aspiring Machine Learning & Generative AI Engineer
-
----
-
-⭐ If you find this project useful, feel free to star ⭐ the repository and fork it!
 
